@@ -1,0 +1,29 @@
+.status-banner {
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+.status-banner.idle { background: var(--bg-panel); }
+.status-banner.check {
+  background: rgba(220,50,50,0.12);
+  border-color: #b91c1c;
+  animation: flash 0.8s ease infinite alternate;
+}
+@keyframes flash { from{opacity:1} to{opacity:0.8} }
+.status-banner.win {
+  background: rgba(201,168,76,0.1);
+  border-color: var(--gold);
+}
+.status-banner.draw {
+  background: rgba(100,100,100,0.2);
+  border-color: #666;
+}
+
+.status-icon { font-size: 1.8rem; line-height: 1; }
+.status-text { font-family: 'Playfair Display', serif; font-size: 1.05rem; font-weight: 700; color: var(--text-primary); }
+.status-sub { font-size: 0.78rem; color: var(--text-muted); }

@@ -1,0 +1,14 @@
+.captured {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 4px 8px;
+  min-height: 28px;
+}
+.cap-piece {
+  font-size: 1.1rem;
+  line-height: 1;
+  opacity: 0.75;
+}
+.white-cap { color: #ddd; -webkit-text-stroke: 0.5px #555; }
+.black-cap { color: #222; -webkit-text-stroke: 0.5px #888; filter: drop-shadow(0 0 1px rgba(255,255,255,0.2)); }
